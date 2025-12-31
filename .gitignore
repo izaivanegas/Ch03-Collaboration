@@ -1,0 +1,6 @@
+.idea/
+logs/
+*.log
+tmp/
+*.tmp
+.DS_Store
