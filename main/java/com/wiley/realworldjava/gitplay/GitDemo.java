@@ -16,5 +16,9 @@ public class GitDemo {
 
         // Display the initial description
         demo.displayDescription();
+
+        //haz mas cambios y commit
+        demo.description = "control de versiones con git es divertido y facil";
+        demo.displayDescription();
     }
 }
